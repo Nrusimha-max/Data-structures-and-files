@@ -1,0 +1,66 @@
+{
+  "rows_used": 50,
+  "rows_skipped": 4,
+  "channel_totals": {
+    "email": {
+      "campaigns": 11,
+      "sent": 215612,
+      "opens": 61578,
+      "clicks": 12082,
+      "open_rate": 0.2856,
+      "click_rate": 0.056
+    },
+    "display": {
+      "campaigns": 8,
+      "sent": 238970,
+      "opens": 68910,
+      "clicks": 13152,
+      "open_rate": 0.2884,
+      "click_rate": 0.055
+    },
+    "native": {
+      "campaigns": 15,
+      "sent": 309007,
+      "opens": 110333,
+      "clicks": 19298,
+      "open_rate": 0.3571,
+      "click_rate": 0.0625
+    },
+    "search": {
+      "campaigns": 8,
+      "sent": 185079,
+      "opens": 46250,
+      "clicks": 7316,
+      "open_rate": 0.2499,
+      "click_rate": 0.0395
+    },
+    "social": {
+      "campaigns": 8,
+      "sent": 212834,
+      "opens": 73850,
+      "clicks": 10934,
+      "open_rate": 0.347,
+      "click_rate": 0.0514
+    }
+  },
+  "top_3_by_click_rate": [
+    {
+      "campaign_id": "CMP-014",
+      "channel": "display",
+      "click_rate": 0.1409,
+      "open_rate": 0.5433
+    },
+    {
+      "campaign_id": "CMP-043",
+      "channel": "search",
+      "click_rate": 0.1199,
+      "open_rate": 0.518
+    },
+    {
+      "campaign_id": "CMP-021",
+      "channel": "email",
+      "click_rate": 0.1152,
+      "open_rate": 0.4698
+    }
+  ]
+}
